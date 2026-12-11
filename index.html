@@ -278,16 +278,24 @@
     <p class="pacote">Pacote: com.jonas.bolsoemdia</p>
 
     <p>O Bolso em Dia é um aplicativo de controle de gastos e orçamento
-    pessoal: você registra despesas e receitas manualmente, organiza por
-    categorias e carteiras, define um orçamento e acompanha quanto sobra
-    por dia. Ele funciona <strong>offline</strong>.</p>
+    pessoal: você registra despesas e receitas digitando, ditando por voz
+    ou, no plano Pro, importando um arquivo de extrato OFX/CSV escolhido
+    por você; organiza por categorias e carteiras, define um orçamento,
+    acompanha quanto sobra por dia e fecha o dia em um toque. Ele não tem
+    conta nem servidor nosso: os seus dados ficam no seu aparelho. As
+    únicas exceções são explicadas neste anexo: o ditado por voz, que usa
+    o reconhecimento de fala do Android, e os arquivos e cópias que
+    <strong>você</strong> decidir guardar ou compartilhar (backup,
+    exportação e backup automático na sua conta Google).</p>
 
     <h3>Aviso</h3>
     <p>O aplicativo é <strong>somente um organizador pessoal de
     gastos</strong>. Ele <strong>não oferece conselho financeiro</strong>,
     não promete ganhos, não faz investimentos, não concede crédito e
     <strong>não se conecta ao seu banco</strong> nem a nenhuma instituição
-    financeira. As decisões sobre o seu dinheiro são sempre suas.</p>
+    financeira. Na importação Pro, o aplicativo usa somente o arquivo de
+    extrato que você mesmo baixar do seu banco e escolher no aplicativo.
+    As decisões sobre o seu dinheiro são sempre suas.</p>
 
     <h3>Sem conta, sem servidor nosso, sem banco, sem propaganda</h3>
     <ul>
@@ -295,8 +303,11 @@
       <li>O aplicativo <strong>não tem servidor nosso</strong>: não recebemos,
       não armazenamos e não enxergamos os seus dados.</li>
       <li>O aplicativo <strong>não se conecta a banco</strong> nem a
-      instituição financeira alguma, e não lê mensagens, notificações ou
-      extratos bancários.</li>
+      instituição financeira alguma: sem API de banco e sem Open Finance.
+      Ele não lê mensagens nem notificações. A única leitura de extrato é
+      o arquivo OFX/CSV que <strong>você</strong> baixar do seu banco e
+      escolher no aplicativo (recurso Pro), processado somente no seu
+      aparelho, como explicado abaixo.</li>
       <li>O aplicativo <strong>não contém propaganda</strong> em nenhuma
       versão, gratuita ou Pro, e <strong>não usa identificador de
       publicidade</strong>.</li>
@@ -312,6 +323,55 @@
       <li><strong>Fotos de recibo</strong> (recurso Pro): fotos que você
       anexa a um lançamento ficam salvas no seu aparelho, dentro dos dados
       do aplicativo.</li>
+      <li><strong>Arquivo de extrato OFX/CSV</strong> (recurso Pro): o
+      arquivo que você escolhe é lido e processado
+      <strong>somente no seu aparelho</strong>, sem conexão com banco e
+      sem envio a servidor, como explicado abaixo.</li>
+      <li><strong>Microfone e voz</strong> (ditado): a permissão de
+      microfone é usada somente para o ditado, quando você toca no
+      microfone. Nós <strong>não gravamos, não armazenamos e não enviamos
+      o seu áudio</strong>, como explicado abaixo.</li>
+    </ul>
+
+    <h3>Importação de extrato OFX/CSV (recurso Pro)</h3>
+    <ul>
+      <li>Você baixa o extrato em OFX ou CSV do seu banco, pelos canais do
+      próprio banco, e <strong>escolhe o arquivo</strong> no aplicativo. O
+      aplicativo não pede a sua senha bancária, <strong>não se conecta ao
+      seu banco</strong> e não usa API de banco nem Open Finance.</li>
+      <li>O arquivo é processado <strong>localmente, somente no seu
+      aparelho</strong>. Ele <strong>não é enviado</strong> a servidor
+      nosso (não temos servidor) nem a terceiros por nós.</li>
+      <li>Antes de gravar qualquer coisa, o aplicativo mostra uma
+      <strong>prévia</strong> dos lançamentos, com
+      <strong>deduplicação</strong> (para não importar o mesmo lançamento
+      duas vezes) e <strong>categorização automática simples, com correção
+      manual</strong> por você. Nada é gravado sem a sua
+      <strong>confirmação</strong>.</li>
+      <li>Os lançamentos importados e confirmados ficam salvos somente no
+      seu aparelho, editáveis e excluíveis como os demais, e entram no
+      backup e na exportação nas condições descritas abaixo.</li>
+    </ul>
+
+    <h3>Ditado por voz (microfone)</h3>
+    <ul>
+      <li>A permissão de microfone é pedida e usada <strong>somente para o
+      ditado</strong>, quando você toca no microfone para registrar
+      falando. Sem esse toque, o aplicativo não ouve nada.</li>
+      <li>O áudio é processado pelo <strong>reconhecimento de fala do
+      Android</strong>, no idioma do celular, conforme o funcionamento do
+      aparelho e do serviço do sistema. Dependendo do aparelho e das suas
+      configurações, esse serviço do sistema pode processar a fala no
+      próprio aparelho ou nos servidores do provedor do sistema: isso é
+      funcionamento do Android, não nosso, e pode ser conferido nas
+      configurações e permissões do aparelho.</li>
+      <li>Nós <strong>não gravamos, não armazenamos e não enviamos o seu
+      áudio</strong>, e não recebemos áudio algum. O que o aplicativo
+      recebe é o texto reconhecido, mostrado numa
+      <strong>prévia editável</strong> antes de salvar.</li>
+      <li>A <strong>alternativa digitada está sempre disponível</strong>:
+      você pode negar ou revogar a permissão de microfone a qualquer
+      momento e continuar registrando digitando, normalmente.</li>
     </ul>
 
     <h3>Backup e exportação</h3>
@@ -349,11 +409,14 @@
 
     <h3>Como excluir os seus dados</h3>
     <ul>
-      <li>Apague lançamentos, categorias, carteiras e metas dentro do
-      próprio aplicativo, ou desinstale o aplicativo para apagar todos os
-      dados salvos no aparelho.</li>
-      <li>Arquivos de backup e planilhas exportadas ficam onde você os
-      guardou: apague-os nesses lugares.</li>
+      <li><strong>Tudo é editável e excluível</strong> dentro do próprio
+      aplicativo: lançamentos (inclusive os importados de extrato e os
+      ditados por voz), categorias, carteiras, orçamento, metas, gastos
+      recorrentes ou parcelados e fotos de recibo. Ou desinstale o
+      aplicativo para apagar todos os dados salvos no aparelho.</li>
+      <li>Arquivos de backup, planilhas exportadas e o arquivo de extrato
+      que você importou ficam onde você os guardou: apague-os nesses
+      lugares.</li>
       <li>A cópia do backup automático fica na sua conta Google e pode ser
       gerenciada nas configurações de backup do seu aparelho e da sua conta
       Google.</li>
