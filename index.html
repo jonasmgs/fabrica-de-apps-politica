@@ -57,7 +57,7 @@
     <h2>Aplicativos cobertos</h2>
     <ul>
       <li><a href="#oiltrack">OilTrack</a> — controle de troca de óleo, manutenção, gastos e quilometragem por GPS</li>
-      <li><a href="#remedioagua">MedDrop</a> — lembretes de remédios e de ingestão de água</li>
+      <li><a href="#remedioagua">MedDrop</a> — lembretes de remédios por cliente</li>
       <li><a href="#bolsoemdia">Bolso em Dia</a> — controle de gastos e orçamento pessoal</li>
       <li><a href="#matica">MATICA</a> — prática diária de matemática em passos pequenos</li>
       <li><a href="#memoriz">MEMORIZ</a> — treino diário de memória com revisão espaçada</li>
@@ -193,9 +193,9 @@
     <h2>Anexo — MedDrop</h2>
     <p class="pacote">Pacote: com.jonas.remedioagua</p>
 
-    <p>O MedDrop é um aplicativo de lembretes de remédios e água: ele avisa os
-    horários dos remédios que você cadastrar e ajuda a lembrar de beber água ao
-    longo do dia, registrando a sua ingestão.</p>
+    <p>O MedDrop é um aplicativo de lembretes de remédios por cliente: você
+    cadastra cada cliente em uma ficha separada, com os remédios, horários e
+    histórico próprios, e ele avisa os horários cadastrados.</p>
 
     <h3>Aviso de saúde</h3>
     <p>O aplicativo é <strong>somente um lembrete</strong>. Ele <strong>não dá
@@ -218,11 +218,11 @@
 
     <h3>Quais dados o aplicativo usa</h3>
     <ul>
-      <li><strong>Dados que você cadastra</strong> (remédios, doses, horários,
-      estoque, histórico de tomadas e registros de ingestão de água): ficam salvos
-      <strong>somente no seu aparelho</strong>.</li>
+      <li><strong>Dados que você cadastra</strong> (clientes e observações da
+      ficha, remédios, doses, horários, estoque, foto e histórico de tomadas):
+      ficam salvos <strong>somente no seu aparelho</strong>.</li>
       <li><strong>Notificações e alarmes</strong>: usados para avisar os horários
-      de remédio e de água que você configurou. Os avisos são gerados
+      de remédio de cada cliente que você configurou. Os avisos são gerados
       <strong>localmente, no próprio aparelho</strong>, sem passar por servidor
       nosso. Você pode desativá-los no aplicativo ou nas permissões do
       Android — nesse caso, os lembretes não serão exibidos.</li>
@@ -230,8 +230,9 @@
 
     <h3>Backup</h3>
     <ul>
-      <li><strong>Backup em arquivo</strong>: você pode gerar um arquivo de backup
-      com os seus dados e salvar ou compartilhar para onde quiser (por exemplo,
+      <li><strong>Backup em arquivo por cliente</strong>: você pode gerar um
+      arquivo de backup com os dados de um cliente e salvar ou compartilhar
+      para onde quiser (por exemplo,
       seu Google Drive, WhatsApp ou arquivos do aparelho). O arquivo só vai para
       onde <strong>você</strong> enviar. Atenção: <strong>o arquivo de backup não
       tem senha</strong> — quem tiver o arquivo tem acesso aos dados nele,
@@ -259,14 +260,15 @@
     aparelho. Para a cobrança e para o pedido de avaliação oficial, o
     aplicativo usa a internet somente para falar com os serviços do Google
     Play; as bibliotecas de cobrança da Google podem enviar a ela dados de
-    diagnóstico da cobrança. <strong>Os seus dados de saúde (remédios,
-    horários, estoque e água) nunca são enviados</strong>: eles continuam
+    diagnóstico da cobrança. <strong>Os seus dados de saúde (clientes,
+    remédios, horários e estoque) nunca são enviados</strong>: eles continuam
     somente no seu aparelho, como explicado acima.</p>
 
     <h3>Como excluir os seus dados</h3>
     <ul>
-      <li>Apague remédios, horários e registros dentro do próprio aplicativo, ou
-      desinstale o aplicativo para apagar todos os dados salvos no aparelho.</li>
+      <li>Apague clientes, remédios, horários e registros dentro do próprio
+      aplicativo, ou desinstale o aplicativo para apagar todos os dados salvos
+      no aparelho.</li>
       <li>Arquivos de backup ficam onde você os guardou: apague-os nesses
       lugares.</li>
       <li>A cópia do backup automático fica na sua conta Google e pode ser
